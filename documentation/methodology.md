@@ -37,13 +37,35 @@ Federal Revenue + State Revenue + Local Revenue = Total Revenue
 
 Records were also examined for unusual revenue and enrollment values.
 
-## 5. School-System Classification
+## 5. School-Level Classification
+
+The Census/NCES school-level classification (SCHLEV) was used to distinguish regular operating school systems from other education-related reporting entities.
+
+01: Elementary school system only
+
+02: Secondary school system only
+
+03: Elementary/secondary school system
+
+05: Vocational or special education system
+
+06: Nonoperating school system
+
+07: Education service agency (ESA)
+
+The primary K–12 school-system analysis focuses on codes 01, 02, and 03. Codes 05, 06, and 07 are kept separate to avoid combining different types of reporting entities in district-level comparisons.
+
+Education service agencies may report substantial revenue without reporting student membership. Therefore, they are not included in the primary revenue-per-student calculations.
+
+Source: NCES, Common Core of Data School District Finance Survey (F-33) documentation.
+
+## 6. School-System Classification
 
 School systems were separated by educational level and governance type.
 
 Elementary, secondary, and unified systems were examined separately from vocational, special education, and nonoperating systems to avoid misleading comparisons.
 
-## 6. Financial Calculations
+## 7. Financial Calculations
 
 Revenue-source percentages were calculated as:
 
@@ -55,7 +77,7 @@ Total Revenue in Dollars / Student Membership
 
 Financial amounts reported in thousands of dollars were multiplied by 1,000 when converting to dollars.
 
-## 7. Limitations
+## 8. Limitations
 
 - School-system-level records are not automatically equivalent to state-level totals.
 - Specialized education systems may not be directly comparable with regular K-12 districts.
