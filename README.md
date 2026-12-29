@@ -1,30 +1,33 @@
-## U.S. K-12 Education Funding Analysis
+# U.S. K-12 Education Funding Analysis (2024)
 
-**Project Overview:**
+## Project Overview
 
-This project analyzes public K-12 education funding across the United States in 2024 using publicly available school finance data.
+This project analyzes public K-12 education funding across the United States using 2024 public school finance data from the U.S. Census Bureau.
 
-The goal is to examine how education revenue varies across states, how funding is distributed between federal, state, and local sources, and how enrollment and school-system characteristics relate to funding patterns.
+The goal is to examine how public education revenue varies across states, how funding is distributed between federal, state, and local sources, and how enrollment and school-system characteristics relate to funding patterns.
 
-**Research Questions:**
+The project uses PostgreSQL for data storage and SQL analysis, with Tableau for interactive data visualization.
+
+## Research Questions
 
 1. How does public school revenue vary across U.S. states?
 2. What percentage of school revenue comes from federal, state, and local sources?
 3. How does revenue per student vary across school systems?
 4. Do funding patterns differ between elementary, secondary, and unified school systems?
 
-**Tools and Technologies**
+## Tools and Technologies
 
-- PostgreSQL — data storage, cleaning, joins, and analysis
-- SQL — data exploration and financial calculations
-- Tableau — planned data visualization
-- GitHub — project documentation and version control
-  
-## Data Sources:
+- **PostgreSQL** — database creation, data storage, joins, and analysis
+- **SQL** — data exploration, cleaning, aggregation, and financial calculations
+- **Tableau Desktop** — dashboard development and data visualization
+- **GitHub** — project documentation and version control
 
-U.S. Census Bureau Public School Finance Data
+## Data Sources
 
-**School-system-level financial data, including:**
+### U.S. Census Bureau Public School Finance Data (2024)
+
+School-system-level financial data, including:
+
 - Total revenue
 - Federal revenue
 - State revenue
@@ -32,36 +35,78 @@ U.S. Census Bureau Public School Finance Data
 - Student membership
 - School-system classifications
 
-**State-Level Spending Per Student Dataset:**
+An official Census state-level summary dataset is also used as a benchmark for state revenue comparisons.
 
-A supplementary dataset containing state-level spending per student and expenditure categories. Its original source and reporting methodology will be documented before making direct comparisons.
+### Supplementary State-Level Spending Per Student Dataset
 
-## Database Structure:
+A supplementary dataset containing state-level spending per student and expenditure categories.
 
-**The PostgreSQL database is organized into two schemas:**
+Its original source and reporting methodology must be verified before making direct comparisons with Census revenue figures.
+
+## Database Structure
+
+The PostgreSQL database is organized into two schemas:
 
 - 'raw_data' — original imported datasets
-- 'analysis' — lookup tables, cleaned data, and analytical views
+- 'analysis' — lookup tables, benchmark data, and analytical tables
 
-## Methodology:
+The database includes state lookup information, Census school finance records, and state-level benchmark revenue data.
 
-The analysis uses SQL queries to explore school-system characteristics, enrollment, and revenue sources.
+## Methodology
 
-Financial values from the Census dataset are reported in thousands of dollars and are converted to dollars when calculating revenue per student.
+SQL queries are used to examine school-system characteristics, enrollment, and revenue sources.
 
-School-system types and educational levels are examined separately to avoid treating different types of reporting agencies as directly comparable.
+Key methodological considerations include:
 
-Revenue per student is distinguished from expenditure per student.
+- Census financial values are reported in thousands of dollars and converted to dollars when calculating revenue per student.
+- 'FIPST' is used to match school-system records to state lookup information.
+- School-system types and educational levels are examined separately to avoid treating different reporting agencies as directly comparable.
+- Revenue per student is distinguished from expenditure per student.
+- Official state-level Census summary figures are used as a benchmark rather than assuming that every school-system record can be added together without overlap.
 
-**Repository Structure:**
+A revenue reconciliation discrepancy was identified in the Nebraska state benchmark. The reported figures have not been artificially adjusted, and this limitation is documented for transparency.
 
+## Tableau Dashboard
+
+### U.S. Public School Funding Analysis (2024)
+
+The completed Tableau dashboard visualizes public education funding across the 50 states.
+
+Dashboard features include:
+
+- Total U.S. public school revenue
+- Federal, state, and local funding percentages
+- National revenue by funding source
+- State-level funding breakdowns
+
+See the `tableau/` folder for the packaged workbook and dashboard screenshots.
+
+## Repository Structure
+
+```text
 education_funding_project/
 ├── data/
 ├── sql/
 ├── tableau/
+│   ├── workbook/
+│   ├── screenshots/
+│   └── README.md
 ├── documentation/
 └── README.md
+```
 
-## Project Status:
+## Project Status
 
-In progress. The next phase will expand the analysis across all 50 states and develop interactive Tableau visualizations.
+**Completed:**
+- PostgreSQL database setup
+- Census dataset import
+- State lookup table creation
+- SQL exploration and funding calculations
+- Official state benchmark import
+- Initial Tableau dashboard development
+- Project documentation and GitHub organization
+
+**Future Improvements:**
+- Verify supplementary per-student dataset methodology
+- Expand and validate school-system-level comparisons
+- Add additional visualizations and analytical findings
