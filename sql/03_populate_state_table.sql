@@ -1,6 +1,7 @@
 /*  Project: Education Funding Analysis
     Purpose: Insert all 50 U.S. states into the lookup table 
-            according to their FIPS code, which some numbers are skipped */
+            according to their FIPS code, which some numbers are skipped.
+            AI was used to create this to save time.*/
 
 INSERT INTO analysis.state_lookup
     (fipst, state_name, abbreviation)
