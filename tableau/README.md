@@ -1,25 +1,36 @@
 # Tableau Visualizations
 
-This folder contains the Tableau dashboards and visualizations developed for the U.S. K-12 Education Funding Analysis project.
+This folder contains the Tableau dashboard developed for the **U.S. K-12 Education Funding Analysis** project.
 
-## Planned Dashboards
+## Dashboard: U.S. Public School Funding Analysis (2024)
 
-### 1. State Education Funding Comparison
-- Total public school revenue by state
-- Federal, state, and local funding percentages
-- Geographic funding comparisons
+The interactive dashboard examines public education revenue across U.S. states and compares the three primary funding sources: federal, state, and local revenue.
 
-### 2. Revenue Per Student
-- Revenue per student by state
-- Comparison of funding across school-system levels
-- Identification of unusually high or low values
+### Dashboard Features
 
-### 3. Funding Sources
-- Federal versus state versus local revenue
-- Funding-source distribution
-- Differences in funding structures across states
+- **Total U.S. Revenue:** Overall public school revenue across the 50 states.
+- **Funding Source Percentages:** Federal, state, and local shares of total revenue.
+- **National Funding Sources:** Comparison of total revenue by funding source.
+- **State Funding Breakdown:** Comparison of federal, state, and local revenue across states.
 
-## Files
+## Tools Used
 
-- `workbook/` — Tableau workbook files
-- `dashboard_screenshots/` — Dashboard screenshots for the project portfolio
+- Tableau Desktop
+- PostgreSQL
+- SQL
+- U.S. Census Bureau Public Elementary-Secondary School Finance Data (2024)
+
+## Project Files
+
+- `workbook/` — Packaged Tableau workbook (`.twbx`).
+- `screenshots/` — Screenshots of the completed dashboard.
+
+## Methodology and Limitations
+
+State-level revenue figures are based on the 2024 Census summary data. Funding percentages are calculated using the reported federal, state, and local revenue categories.
+
+A revenue reconciliation discrepancy was identified in the Nebraska benchmark data. The difference is documented and the reported figures have not been artificially adjusted.
+
+## Project Status
+
+**Completed:** Initial Tableau dashboard and visualizations.
