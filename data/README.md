@@ -2,32 +2,31 @@
 
 This folder contains the datasets used in the U.S. K-12 Education Funding Analysis project.
 
-## 1. U.S. Census Bureau School Finance Data (2024)
+## 1. Raw Census Data
 
-**Source:** U.S. Census Bureau, Public Elementary-Secondary School System Finances.
+**File:** `elsec24.csv`
 
-Contains school-system-level information, including:
+This file contains raw school-system-level financial data from the U.S. Census Bureau's Fiscal Year 2024 Public Elementary-Secondary Education Finance data collection.
 
+The dataset includes information on:
 - Total revenue
-- Federal revenue
-- State revenue
-- Local revenue
+- Federal, state, and local revenue
+- Total expenditures
 - Student membership
 - School-system classifications
 
 Financial values are reported in thousands of dollars.
 
-## 2. Official State-Level Census Summary (2024)
+## 2. Processed State-Level Data
 
-The official Census summary workbook was used to create a 50-state benchmark table for comparing total, federal, state, and local public school revenue.
+**File:** `census_state_benchmark_2024.csv`
 
-This benchmark supports the national Tableau dashboard.
+This file contains state-level summary figures used for national comparisons and the Tableau dashboard. It includes total revenue and revenue by funding source for each state.
 
-## 3. Supplementary Spending Per Student Dataset
+## Data Notes
 
-A supplementary dataset containing state-level spending per student and expenditure categories.
+The raw school-system dataset and the state-level benchmark serve different purposes. The raw data supports detailed school-system analysis, while the benchmark supports consistent state-level comparisons.
 
-The original source and reporting methodology are still being verified. It is not treated as directly comparable to Census revenue data until those definitions are confirmed.
 
 ## Data Preparation
 
